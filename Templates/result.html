@@ -1,0 +1,20 @@
+<html>
+<head>
+    <title>Your Vibe</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="{{ mood|default('neutral')|lower }}">
+
+    <div class="card">
+        <h1> Your Music Vibe </h1>
+
+        <p>You’re into <span class="highlight">{{ genre }}</span></p>
+        <p>Loving <span class="highlight">{{ artist }}</span></p>
+        <p>Current mood: <span class="highlight">{{ mood }}</span></p>
+
+        <a href="/" class="back-btn">← Try Again</a>
+    </div>
+
+</body>
+</html>

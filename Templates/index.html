@@ -1,0 +1,22 @@
+<html>
+<head>
+    <title>Music Vibes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="card">
+        <h1>🎵 Music Vibes</h1>
+        <p class="subtitle">Discover your aesthetic sound</p>
+
+        <form action="/music" method="POST">
+            <input type="text" name="genre" placeholder="Favorite Genre" required>
+            <input type="text" name="artist" placeholder="Favorite Artist" required>
+            <input type="text" name="mood" placeholder="Mood (chill, hype, sad...)" required>
+
+            <button type="submit">Generate</button>
+        </form>
+    </div>
+
+</body>
+</html>
